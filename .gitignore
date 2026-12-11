@@ -1,0 +1,8 @@
+tests/*.tif
+_ref/
+_e2e/
+_parts/
+_trash_old_plan/
+_parts_backup/
+__pycache__/
+*.pyc
